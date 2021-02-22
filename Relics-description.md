@@ -12,7 +12,7 @@ Note: Supports any modded bow and arrow, which properly registered projectile.
 <img align="right" src="https://i.imgur.com/pk770ll.png">
 
 **Bastion Ring** - Grants 30% chance to point the nearest bastion while killing Piglin.<br/>
-Obtaining: Piglin's Bastion, Nether Bridge.<br/>
+Obtaining: Piglin's Bastion, Nether Fortress.<br/>
 <br/>
 
 ***
@@ -128,7 +128,7 @@ Obtaining: Mineshaft, Stronghold.
 <img align="right" src="https://i.imgur.com/H65eDkJ.png">
 
 **Magma Walker** - Temporarily condenses lava under player's feet to the magma stone. This stone have 4 states, which gradually change during the existence of the stone, first one is fully safe for other players and mobs, another states will deal small damage to entities (similar to magma block). This relic also fully removes damage from "hot blocks", like vanilla magma or magma stone.<br/>
-Obtaining: Nether Bridge., Ruined Portal<br/>
+Obtaining: Nether Fortress, Ruined Portal<br/>
 Note: Only lava source blocks can be condensed.
 
 ***
@@ -143,7 +143,7 @@ Obtaining: End City.<br/>
 <img align="right" src="https://i.imgur.com/f6FmDyR.png">
 
 **Rage Glove** - Adds something like combo-attacks: dealing damage to the same entity multiple times will increase dealt damage by 10% for each combo-stack of damage dealt. Same with incoming damage, but multiplier is lower - only 5%.
-Obtaining: Nether Bridge.<br/>
+Obtaining: Nether Fortress.<br/>
 <br/>
 
 ***
@@ -151,7 +151,7 @@ Obtaining: Nether Bridge.<br/>
 <img align="right" src="https://i.imgur.com/UmFrUG8.png">
 
 **Reflection Necklace** - Accumulates charges, which then can be used to fully reflect incoming from the mob or player damage. Charge accumulation speed depends on current amount of charges. For first charge it is 1 minute, second - 2 minutes, third - 3 minutes, etc.
-Obtaining: Nether Bridge.<br/>
+Obtaining: Nether Fortress.<br/>
 <br/>
 
 ***
