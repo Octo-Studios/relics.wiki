@@ -8,13 +8,13 @@ Note: Supports any modded bow and arrow, which properly registered projectile.
 ***
 
 **Bastion Ring** - Grants 30% chance to point the nearest bastion while killing Piglin.<br/>
-Obtaining: Piglin's Bastion
+Obtaining: Piglin's Bastion, Nether Bridge
 
 ***
 
 **Camouflage Ring** - Grants ability to hide in the tall grass up to a 1-minute while sneaking. Slowly regenerates time reserve when the ability is inactive. Doubles dealt from invisibility damage.<br/>
-Obtaining: Jungle Temple, Igloo.<br/>
-Note: Supports any modded tall grass and flowers, which is properly registered.
+Obtaining: Jungle Temple.<br/>
+Note: Supports any modded tall grass and flowers, which are properly registered.
 
 ***
 
@@ -45,8 +45,8 @@ Obtaining: End City, Stronghold.
 ***
 
 **Fragrant Flower** - Makes all bees friendly to the player. Each player attack will make bees angry to the target. Nearest pollinated bees will take nectar to relic's buffer, which can be released later to grow plants around and heal entities (or damage undead).<br/>
-Obtaining: Jungle Temple, Igloo, Mineshaft.<br/>
-Note: Supports any modded bees, which is properly registered.
+Obtaining: Jungle Temple, Mineshaft.<br/>
+Note: Supports any modded bees, which are properly registered.
 
 ***
 
@@ -61,7 +61,7 @@ Obtaining: Village butcher's house.
 ***
 
 **Ice Skates** - Increases movement speed on ice. Grants ability to ram mobs while skating - damage and knock back depends on time spent for skating. Grants ability to freeze water under feet reducing skating time.<br/>
-Obtaining: Snowy Village.
+Obtaining: Snowy Village, Taiga Village, Igloo.
 
 ***
 
@@ -81,7 +81,7 @@ Obtaining: Mineshaft, Stronghold.
 ***
 
 **Magma Walker** - Temporarily condenses lava under player's feet to the magma stone. This stone have 4 states, which gradually change during the existence of the stone, first one is fully safe for other players and mobs, another states will deal small damage to entities (similar to magma block). This relic also fully removes damage from "hot blocks", like vanilla magma or magma stone.<br/>
-Obtaining: Nether Bridge.<br/>
+Obtaining: Nether Bridge., Ruined Portal<br/>
 Note: Only lava source blocks can be condensed.
 
 ***
@@ -103,7 +103,7 @@ Obtaining: Nether Bridge.<br/>
 
 **Scarab Talisman** - Increases player's movement speed in desert biome. Removes damage from falling on sand and suffocation in blocks.<br/>
 Obtaining: Desert Pyramid, Desert Village.<br/>
-Note: Works with all modded desert biomes, which is registered properly.
+Note: Works with all modded desert biomes, which are properly registered.
 
 ***
 
