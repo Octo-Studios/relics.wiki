@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="https://i.imgur.com/o7kQb59.png">
+  <img src="https://i.imgur.com/oAtDd7l.png">
 <p/>
-
-***
+<br/>
+<br/>
+<br/>
 
 <img align="right" src="https://i.imgur.com/wdbCtDN.png">
 
@@ -201,5 +202,3 @@ Obtaining: Mineshaft, Stronghold.
 
 **Stellar Catalyst** - Grants chance to summon a falling star on each attack while night. Dealt damage must be higher than 3. Falling star damage depends on dealt for summon damage and equal 50% of it.<br/>
 Obtaining: End City.
-
-***
