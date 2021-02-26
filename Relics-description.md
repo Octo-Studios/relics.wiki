@@ -91,6 +91,15 @@ Obtaining: Village butcher's house.
 
 ***
 
+<img align="right" src="https://i.imgur.com/qk8h5ZT.png">
+
+**Ice Breaker** - Causes shockwave after player falls to the ground while holding [Shift].<br/>
+Obtaining: Igloo, Snowy Village, Tundra Village.
+<br/>
+<br/>
+
+***
+
 <img align="right" src="https://i.imgur.com/PPIAalX.png">
 
 **Ice Skates** - Increases movement speed on ice. Grants ability to ram mobs while skating - damage and knock back depends on time spent for skating. Grants ability to freeze water under feet reducing skating time.<br/>
