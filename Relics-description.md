@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://i.imgur.com/o7kQb59.png">
+<p/>
 
 ***
 
