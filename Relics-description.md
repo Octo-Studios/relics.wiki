@@ -21,6 +21,14 @@ Obtaining: Piglin's Bastion, Nether Fortress.<br/>
 
 ***
 
+<img align="right" src="https://i.imgur.com/ZrnnIYR.png">
+
+**Blazing Flask** - Consumes fire around and uses it for a weak levitation ability. Fully removes damage from fire.<br/>
+Obtaining: Piglin's Bastion, Nether Fortress.<br/>
+<br/>
+
+***
+
 <img align="right" src="https://i.imgur.com/Is5eCtQ.png">
 
 **Camouflage Ring** - Grants ability to hide in the tall grass up to a 1-minute while sneaking. Slowly regenerates time reserve when the ability is inactive. Doubles dealt from invisibility damage.<br/>
