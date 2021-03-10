@@ -105,7 +105,7 @@ Obtaining: Village butcher's house.
 
 <img align="right" src="https://i.imgur.com/qk8h5ZT.png">
 
-**Ice Breaker** - Causes shockwave after player falls to the ground while holding [Shift].<br/>
+**Ice Breaker** - Causes shockwave after player falls to the ground while holding [Shift]. Increases knockback resistance and grants wall slipping ability<br/>
 Obtaining: Igloo, Snowy Village, Tundra Village.
 <br/>
 <br/>
