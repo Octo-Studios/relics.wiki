@@ -206,6 +206,15 @@ Obtaining: Mineshaft, Stronghold.
 
 ***
 
+<img align="right" src="https://i.imgur.com/725PNB5.png">
+
+**Spider Necklace** - Grants ability to climb the walls<br/>
+Obtaining: Mineshaft, Stronghold.
+<br/>
+<br/>
+
+***
+
 <img align="right" src="https://i.imgur.com/eBdORnH.png">
 
 **Stellar Catalyst** - Grants chance to summon a falling star on each attack while night. Dealt damage must be higher than 3. Falling star damage depends on dealt for summon damage and equal 50% of it.<br/>
