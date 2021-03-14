@@ -208,8 +208,17 @@ Obtaining: Mineshaft, Stronghold.
 
 <img align="right" src="https://i.imgur.com/725PNB5.png">
 
-**Spider Necklace** - Grants ability to climb the walls<br/>
+**Spider Necklace** - Grants ability to climb the walls.<br/>
 Obtaining: Mineshaft, Stronghold.
+<br/>
+<br/>
+
+***
+
+<img align="right" src="https://i.imgur.com/8p4a7nN.png">
+
+**Spore Sack** - Grants ability to disperse poisonous spores when a projectile hits block or mob.<br/>
+Obtaining: Jungle Temple.
 <br/>
 <br/>
 
