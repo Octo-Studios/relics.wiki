@@ -185,6 +185,13 @@ Note: Works with all modded desert biomes, which are properly registered.
 
 ***
 
+<img align="right" src="https://i.imgur.com/dYeI7Ig.png">
+
+**Shadow Glaive** - When in the offhand, grants chance to summon glaive, which bounces between mobs around. Glaive damage based on dealt damage before summon and decreases after each bounce.<br/>
+Obtaining: End City.<br/>
+
+***
+
 <img align="right" src="https://i.imgur.com/vQ3fPHh.png">
 
 **Soul Devourer** - Accumulates souls of defeated entities, proportionately increasing dealing damage by 10% for each stack of damage dealt. Holding down [Shift] key will release all accumulated souls to damage and knock back all nearby entities.<br/>
