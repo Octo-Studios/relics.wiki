@@ -5,7 +5,7 @@
 <br/>
 <br/>
 
-<img align="right" src="https://i.imgur.com/Hu8qXSk.png">
+<img align="right" src="https://i.imgur.com/HlMii5a.png">
 
 **Arrow Quiver** - Grant 20% chance to shoot 3 arrows from bow.<br/>
 Obtaining: Village fletcher's house, Village butcher's house.<br/>
