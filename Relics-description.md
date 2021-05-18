@@ -5,7 +5,7 @@
 <br/>
 <br/>
 
-<img align="right" src="https://i.imgur.com/wdbCtDN.png">
+<img align="right" src="https://i.imgur.com/Hu8qXSk.png">
 
 **Arrow Quiver** - Grant 20% chance to shoot 3 arrows from bow.<br/>
 Obtaining: Village fletcher's house, Village butcher's house.<br/>
@@ -146,7 +146,7 @@ Obtaining: Mineshaft, Stronghold.
 
 ***
 
-<img align="right" src="https://i.imgur.com/H65eDkJ.png">
+<img align="right" src="https://i.imgur.com/NIGaku9.png">
 
 **Magma Walker** - Temporarily condenses lava under player's feet to the magma stone. This stone have 4 states, which gradually change during the existence of the stone, first one is fully safe for other players and mobs, another states will deal small damage to entities (similar to magma block). This relic also fully removes damage from "hot blocks", like vanilla magma or magma stone.<br/>
 Obtaining: Piglin's Bastion, Nether Fortress, Ruined Portal<br/>
@@ -158,6 +158,13 @@ Note: Only lava source blocks can be condensed.
 
 **Midnight Robe** - Hides player in shadows and increases movement speed during the night if his health falls lower 20% of the max health. Attack from the invisibility will be double dealt damage, but invisibility will be temporarily disabled for the next 5 seconds.<br/>
 Obtaining: End City.<br/>
+
+***
+
+<img align="right" src="https://i.imgur.com/7rSck6z.png">
+
+**Out Runner** - Grants ability to gain a movement speed and step height boost after running for a certain distance continuously.<br/>
+Obtaining: Mineshaft, Stronghold.<br/>
 
 ***
 
