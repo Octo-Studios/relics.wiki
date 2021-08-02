@@ -5,6 +5,14 @@
 <br/>
 <br/>
 
+<img align="right" src="https://i.imgur.com/PMLeimG.png">
+
+**Amphibian Boot** - Increases movement speed at the bottom of the sea.<br/>
+Obtaining: Underwater Ruins, Shipwreck Treasures.<br/>
+<br/>
+
+***
+
 <img align="right" src="https://i.imgur.com/HlMii5a.png">
 
 **Arrow Quiver** - Grant 20% chance to shoot 3 arrows from bow.<br/>
@@ -158,6 +166,15 @@ Note: Only lava source blocks can be condensed.
 
 **Midnight Robe** - Hides player in shadows and increases movement speed during the night if his health falls lower 20% of the max health. Attack from the invisibility will be double dealt damage, but invisibility will be temporarily disabled for the next 5 seconds.<br/>
 Obtaining: End City.<br/>
+
+***
+
+<img align="right" src="https://i.imgur.com/2IARYX9.png">
+
+**Old Boot** - Slightly increases movement speed.<br/>
+Obtaining: Fishing.<br/>
+<br/>
+<br/>
 
 ***
 
