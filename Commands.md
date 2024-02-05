@@ -6,6 +6,7 @@
 `/relics level (SET|ADD|TAKE) <amount>` - Changes level of the relic. If ADD method was called, also automatically changes amount of ability points. <br/>
 `/relics experience (SET|ADD|TAKE) <amount>` - Changes experience of the relic. <br/>
 `/relics points (SET|ADD|TAKE) <amount>` - Changes amount of relic upgrade points. <br/>
+`/relics (maximize|minimize)` - Fully upgrades/downgrades relic stats. <br/>
 
 ### Abilities: <br/>
 `/relics ability points (SET|ADD|TAKE) <ability> <amount>` - Changes amount of ability upgrade points. <br/>
