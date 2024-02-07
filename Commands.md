@@ -7,6 +7,7 @@
 `/relics experience (SET|ADD|TAKE) <amount>` - Changes experience of the relic. <br/>
 `/relics points (SET|ADD|TAKE) <amount>` - Changes amount of relic upgrade points. <br/>
 `/relics (maximize|minimize)` - Fully upgrades/downgrades relic stats. <br/>
+`/relics config reload` - Reloads all mod configs. <br/>
 
 ### Abilities: <br/>
 `/relics ability points (SET|ADD|TAKE) <ability> <amount>` - Changes amount of ability upgrade points. <br/>
