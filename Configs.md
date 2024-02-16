@@ -15,7 +15,7 @@ This block includes a list of abilities that are inherent to each specific relic
 
 ***
 
-### leveling
+### `leveling`
 This block includes a set of characteristics responsible for leveling up the relic: <br/>
 * `initialCost` - the amount of experience required to level up to relic level 1 <br/>
 * `maxLevel` - the maximum level of the relic <br/>
