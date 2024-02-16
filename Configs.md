@@ -2,8 +2,8 @@ Configuration files are located in the directory `../configs/%modid%/%itemid%.js
 
 ***
 
-### `ability`
-This block includes a list of abilities that are inherent to each specific relic. Each ability guaranteedly contains a list of several parameters: <br/>
+### Abilities
+`ability` block includes a list of abilities that are inherent to each specific relic. Each ability guaranteedly contains a list of several parameters: <br/>
 * `requiredPoints` - the number of upgrade points required to increase the ability level. <br/>
 * `requiredLevel` - the relic level from which the ability is unlocked. <br/>
 * `maxLevel` - the maximum level to which the ability can be raised. <br/>
@@ -17,16 +17,16 @@ This block includes a list of abilities that are inherent to each specific relic
 
 ***
 
-### `leveling`
-This block includes a set of characteristics responsible for leveling up the relic: <br/>
+### Leveling
+`leveling` block includes a set of characteristics responsible for leveling up the relic: <br/>
 * `initialCost` - the amount of experience required to level up to relic level 1 <br/>
 * `maxLevel` - the maximum level of the relic <br/>
 * `step` - the amount of experience by which the amount of experience required for each level of the relic increases <br/>
 
 ***
 
-### `loot`
-This block is responsible for generating items in chests and includes the following: <br/>
+### Loot
+`loot` block is responsible for generating items in chests and includes the following: <br/>
 * `entries` - a list of key-value pairs, where the key is a textual identifier of the loot table (supports regular expressions), and the value is the probability of generating the relic within its bounds.
 
 ***
