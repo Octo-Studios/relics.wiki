@@ -1,4 +1,4 @@
-Configuration files for relics are located in the directory `../configs/%modid%`. Each relic has its unique configuration, which is built according to one common template and is divided into several categories: <br/>
+Configuration files are located in the directory `../configs/%modid%/%itemid%.json`. Each relic has its unique configuration, which is built according to one common template and is divided into several categories: <br/>
 
 ***
 
