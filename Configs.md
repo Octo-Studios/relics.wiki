@@ -7,7 +7,7 @@ Configuration files are located in the directory `../configs/%modid%/%itemid%.js
 * `requiredPoints` - the number of upgrade points required to increase the ability level. <br/>
 * `requiredLevel` - the relic level from which the ability is unlocked. <br/>
 * `maxLevel` - the maximum level to which the ability can be raised. <br/>
-* stats - a block element containing a list of characteristics of each specific ability. It has a number of parameters: <br/>
+* `stats` - a block element containing a list of characteristics of each specific ability. It has a number of parameters: <br/>
     * `minInitialValue`/`maxInitialValue` - the minimum and maximum base value of the stat. It is randomly chosen within a given range when the relic is first created. <br/>
     * `minThresholdValue`/`maxThresholdValue` - the minimum and maximum threshold value of the characteristic. It defines a hard limit that cannot be exceeded through ability level upgrades or other means. <br/>
     * `upgradeOperation` - the type of mathematical expression executed when calculating the characteristic's value depending on the ability level. Supports the following values: `MULTIPLY_BASE`, `MULTIPLY_TOTAL`, and `ADD`. <br/>
